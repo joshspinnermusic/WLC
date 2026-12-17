@@ -1,0 +1,25 @@
+{
+  "name": "wlc-netlify",
+  "version": "2.3.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/check.mjs",
+    "start": "node local.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "exceljs": "^4.4.0",
+    "otpauth": "^9.6.0",
+    "postgres": "^4.3.0",
+    "qrcode": "^1.5.4",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  },
+  "private": true
+}
